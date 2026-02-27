@@ -1,0 +1,37 @@
+services:
+  - type: web
+    name: n8n-agency
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: N8N_HOST
+        value: 0.0.0.0
+      - key: N8N_PORT
+        value: 10000
+      - key: N8N_PROTOCOL
+        value: https
+      - key: WEBHOOK_URL
+        value: https://n8n-agency.onrender.com
+      - key: N8N_EDITOR_BASE_URL
+        value: https://n8n-agency.onrender.com
+      - key: EXECUTIONS_PROCESS
+        value: main
+      - key: N8N_PUSH_BACKEND
+        value: websocket
+      - key: N8N_SECURE_COOKIE
+        value: false
+      - key: GENERIC_TIMEZONE
+        value: Asia/Kolkata
+      - key: N8N_DEFAULT_LOCALE
+        value: en
+      - key: N8N_ENCRYPTION_KEY
+        value: REPLACE_WITH_ANY_32_CHARACTER_STRING
+      - key: DB_TYPE
+        value: sqlite
+      - key: DB_SQLITE_DATABASE
+        value: /opt/render/project/src/.n8n/database.sqlite
+      - key: N8N_USER_FOLDER
+        value: /opt/render/project/src/.n8n

@@ -1,0 +1,14 @@
+{
+  "name": "n8n-agency",
+  "version": "1.0.0",
+  "description": "n8n Agency Server",
+  "scripts": {
+    "start": "n8n start"
+  },
+  "dependencies": {
+    "n8n": "latest"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
